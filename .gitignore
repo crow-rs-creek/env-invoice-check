@@ -1,0 +1,8 @@
+# local ignores - crow-rs-creek
+target/
+*.log
+.pytest_cache/
+.idea/
+.env.local
+tmp/
+*.bak
