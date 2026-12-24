@@ -6,3 +6,5 @@ fn main() {
     }
     println!("valid={} invalid={}", ok, bad);
 }
+#[allow(dead_code)]
+fn trim_newlines(s: &str) -> &str { s.trim_end_matches(['\r', '\n']) }
